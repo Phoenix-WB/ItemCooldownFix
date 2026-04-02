@@ -6,8 +6,11 @@ version="${mod_version}" #mandatory
 displayName="${mod_name}" #mandatory
 authors="pianist_wb"
 
+displayURL = "https://www.curseforge.com/minecraft/mc-mods/item-cooldown-fix"
+logoFile="itemcooldownfix_logo.png"
+
 description='''
-Makes cooldowns persistent.
+Makes item cooldowns persistent.
 '''
 
 [[mixins]]
