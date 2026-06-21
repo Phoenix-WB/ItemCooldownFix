@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "com.pianist_wb.itemcooldownfix.mixin",
+	"combatibilityLevel": "JAVA_25",
+	"refmap": "itemcooldownfix.refmap.json",
+	"mixins": [
+		"MixinServerPlayer"
+	],
+	"client": [
+	],
+	"minVersion": "0.8"
+}
